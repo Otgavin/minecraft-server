@@ -199,7 +199,7 @@ body {
     align-items: center;
     align-content: center;
     justify-content: center;
-    background: rgba(0, 0, 0, .5) url('https://imgur.com/cGMLytH.png');
+    background: rgba(0, 0, 0, .55) url('hero.png');
     background-blend-mode: darken;
     background-repeat: no-repeat;
     background-position: 50% 50%;
@@ -208,6 +208,30 @@ body {
 .main1_logo_a {
     margin-bottom: var(--nice-padding);
     cursor: default;
+}
+
+.brand-lockup {
+    color: #fff;
+    font-size: clamp(3rem, 9vw, 7rem);
+    font-weight: 700;
+    letter-spacing: .08em;
+    line-height: .9;
+    text-align: center;
+    text-decoration: none;
+    text-shadow: 0 .3rem .6rem #000;
+}
+
+.brand-lockup span {
+    color: var(--accent1);
+}
+
+.brand-lockup small {
+    display: block;
+    margin-top: 1rem;
+    color: #fff;
+    font-size: .16em;
+    font-weight: 500;
+    letter-spacing: .55em;
 }
 
 .main1_logo {
@@ -261,6 +285,35 @@ body {
 
 .main1_ipcopier_text2 {
     font-size:1.5rem;
+}
+
+.server-status {
+    min-height: 1.5rem;
+    margin: 1rem 0 0;
+    color: #d4f7d4;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.discord-placeholder {
+    box-sizing: border-box;
+    display: flex;
+    width: 350px;
+    min-height: 240px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: #5865f2;
+    border-radius: var(--roundness);
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.discord-placeholder small {
+    margin-top: .75rem;
+    font-size: .9rem;
+    font-weight: 500;
 }
 
 .main1_popup {
