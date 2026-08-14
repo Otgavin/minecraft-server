@@ -240,7 +240,8 @@ body {
     margin-left:auto;
     margin-right: auto;
     transition: all .5s;
-    max-width: 40rem;
+    width: min(52rem, calc(100vw - 2rem));
+    height: auto;
 }
 .main1_logo:hover {
     transform: scale(1.05)
