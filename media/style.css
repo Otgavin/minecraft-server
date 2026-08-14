@@ -27,7 +27,7 @@ body {
     padding-top:5rem;
     margin-top: -5rem;
 }
-#discord {
+#community {
     padding-top:5rem;
     margin-top: -5rem;
 }
@@ -296,7 +296,7 @@ body {
     text-align: center;
 }
 
-.discord-placeholder {
+.qq-group-card {
     box-sizing: border-box;
     display: flex;
     width: 350px;
@@ -304,14 +304,14 @@ body {
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    background: #5865f2;
+    background: #12b7f5;
     border-radius: var(--roundness);
     font-size: 2rem;
     font-weight: 700;
     text-align: center;
 }
 
-.discord-placeholder small {
+.qq-group-card small {
     margin-top: .75rem;
     font-size: .9rem;
     font-weight: 500;

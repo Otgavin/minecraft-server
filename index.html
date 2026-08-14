@@ -14,7 +14,7 @@
     <nav class="desktop_navbar" aria-label="主导航">
       <a href="#top"><img class="desktop_navbar_logo_img" src="media/logo_small.png" alt="养老院"></a>
       <a href="#more" class="desktop_navbar_link">特色</a>
-      <a href="#discord" class="desktop_navbar_link">社区</a>
+      <a href="#community" class="desktop_navbar_link">社区</a>
       <a href="#about" class="desktop_navbar_link">团队</a>
       <div class="desktop_navbar_link2_div"><a href="#join" class="desktop_navbar_link2">立即加入</a></div>
     </nav>
@@ -23,7 +23,7 @@
       <a href="#top" class="mobile_navbar_logo_img_a"><img class="mobile_navbar_logo_img" src="media/logo_small.png" alt="养老院"></a>
       <div id="mobile_navbar_links">
         <a class="mobile_navbar_link" href="#more">特色</a>
-        <a class="mobile_navbar_link" href="#discord">社区</a>
+        <a class="mobile_navbar_link" href="#community">社区</a>
         <a class="mobile_navbar_link" href="#about">团队</a>
         <a class="mobile_navbar_link" href="#join">立即加入</a>
       </div>
@@ -55,15 +55,15 @@
         </div>
       </section>
 
-      <div id="discord"></div>
+      <div id="community"></div>
       <section class="main4">
         <h2 class="headline">加入社区</h2>
         <div class="main4_dc_div">
-          <div class="discord-placeholder" aria-label="Discord 社区小组件占位">Discord<br><small>配置邀请链接后即可启用</small></div>
+          <div class="qq-group-card" aria-label="养老院 QQ 群，群号 820966937">QQ 群<br><small>群号：820966937</small></div>
           <div class="main4_dc_description_div">
             <h3 class="main4_dc_description_title">和伙伴们相遇</h3>
             <p class="main4_dc_description">・获取开服与活动通知<br>・寻找一起冒险的伙伴<br>・提交建议与问题反馈<br>・展示你的建筑作品</p>
-            <a href="#" class="main4_dc_button_a" id="discord-link"><span class="main4_dc_button">加入 Discord</span></a>
+            <a href="https://qm.qq.com/q/Vmpzvu4y4y" class="main4_dc_button_a" target="_blank" rel="noopener noreferrer"><span class="main4_dc_button">加入 QQ 群</span></a>
           </div>
         </div>
       </section>
@@ -89,7 +89,7 @@
     <footer class="copyright_div"><a href="https://github.com/FQQD/MCServer-Web-Template" class="copyright">Made by FQQD 2023 · 中文化与定制：养老院</a></footer>
 
     <script>
-      const config = { javaIp: 'mc.yanglaomc.com', discordInvite: '' };
+      const config = { javaIp: 'mc.yanglaomc.com' };
       document.getElementById('server-ip').textContent = config.javaIp;
       document.getElementById('ip-copy').addEventListener('click', async () => {
         await navigator.clipboard.writeText(config.javaIp);
@@ -110,9 +110,6 @@
         .then((response) => response.json())
         .then((data) => { status.textContent = data.online ? `服务器在线 · ${data.players.online}/${data.players.max} 位冒险者正在游玩` : '服务器当前离线或尚未配置真实 IP'; })
         .catch(() => { status.textContent = '填写真实服务器 IP 后，这里会显示实时在线状态'; });
-      const discordLink = document.getElementById('discord-link');
-      if (config.discordInvite) discordLink.href = config.discordInvite;
-      else discordLink.addEventListener('click', (event) => { event.preventDefault(); alert('请在页面底部脚本中填写 Discord 邀请链接。'); });
     </script>
   </body>
 </html>
